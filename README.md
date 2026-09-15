@@ -89,7 +89,5 @@ Add a profile image later if desired. The current hero uses a lightweight develo
 
 ## Important
 
-- No EmailJS, Formspree, or other contact-service credentials are required.
-- The current portfolio intentionally has **no resume download** because the resume is not ready yet.
 - Phone number is intentionally public in the Contact section, as requested.
 - Project demo links are the supplied live URLs. GitHub links are also included.
